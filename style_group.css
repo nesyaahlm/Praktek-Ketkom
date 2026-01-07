@@ -1,0 +1,38 @@
+/* Selector Body */
+body {
+    /* Pengautarn Format Text */
+    font-family: 'Geneva';
+    /* Pengaturan Padding (margin batas atas, bawah, samping) */
+    padding: 0,15px;
+}
+
+/* Selector Heading */
+h1{
+    font-size: larger;
+    color: lightcoral;
+    font-family:'Arial';
+    font-weight: 60;
+}
+
+/* Grup Selector */
+h2, h3{
+    /* Pengaturan Warna H2 */
+    color: brown;
+
+}
+
+/* Selector Paragraf */
+p{
+    padding: 25px;
+    font-family: 'Sans serif';
+}
+
+/* Selector Footer */
+footer{
+    /* Pengaturan warna Text Dalam Footer */
+    color: bisque;
+    /* Pengaturan Padding (margin batas atas, bawah, samping) */
+    padding: 25px;
+    /* Pengaturan warna BackGround Footer */
+    background-color: rgba(241, 31, 31, 0.89);
+}

@@ -1,0 +1,14 @@
+.flex-container {
+    display: flex;
+    flex-wrap: nowrap;
+    background-color: gray;
+}
+
+.flex-container > div {
+    background-color: gainsboro;
+    width: 70px;
+    margin: 20px;
+    text-align: center;
+    line-height: 70px;
+    font-size: 20px;
+}

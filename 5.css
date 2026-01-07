@@ -1,0 +1,15 @@
+.flex-container {
+    display: flex;
+    flex-wrap: nowrap;
+    background-color: bisque;
+}
+
+.flex-container > div {
+    background-color: azure;
+    width: 50px;
+    margin: 20px;
+    text-align: center;
+    line-height: 30px;
+    font-size: 30px;
+
+}

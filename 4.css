@@ -1,0 +1,11 @@
+div {
+    background-color: beige;
+    width: 360px;
+    border: 15px solid magenta;
+    padding: 40px;
+    margin: 20px;
+}
+
+img {
+    float: left;
+}

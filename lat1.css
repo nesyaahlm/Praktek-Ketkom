@@ -1,0 +1,13 @@
+div {
+    background-color: aquamarine;
+    margin: 15px;
+    padding: 20px;
+    border: 20px solid mediumpurple;
+}
+
+img {
+    float: left;
+}
+body {
+    font-family: Arial ;
+}
